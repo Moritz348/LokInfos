@@ -1,0 +1,22 @@
+name: LokInfos
+description: Datenbank für Modellbahn-Loks und die Anlage
+version: "1.0.0"
+slug: lokinfos
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+# The page is only reachable through Home Assistant, which checks the login.
+ingress: true
+ingress_port: 8099
+ingress_stream: true
+panel_icon: mdi:train
+panel_title: LokInfos
+# Everyone with a Home Assistant login may use it, not only administrators.
+panel_admin: false
+# Only used to find out in which home network to look for the ECoS.
+hassio_api: true
+# All data is in /config/data. Newer versions call this app_config, both names work.
+map:
+  - addon_config:rw
